@@ -1,6 +1,6 @@
 <div align="center">
 
-# NanDev Portfolio — Editorial-Modern Web & AI Showcase
+# NanDev Portfolio
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16.3.7-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -14,7 +14,7 @@
 
 **NanDev Portfolio** is an interactive, editorial-modern portfolio and service showcase built for **NanDev (Mahfudin Adnan)** — **Web Developer & AI/ML Engineer**. Engineered with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it combines scroll-driven storytelling, custom **WebGL** shaders, and production-ready deployment hygiene.
 
-Demo: [nandev.my.id](https://nandev.my.id) *(update with your active production domain)*
+Demo: [nandev.my.id](https://nandev.my.id)
 
 ---
 
@@ -289,7 +289,6 @@ npx tsc --noEmit && npm run lint && npm run build
 
 - **Brand:** NanDev (Mahfudin Adnan)
 - **GitHub:** [github.com/AdnNyx](https://github.com/AdnNyx)
-- **Email:** mahfudinadnan@gmail.com
 - **Instagram:** [@adn_nyx](https://instagram.com/adn_nyx)
 
 **License:** Privately maintained for **NanDev**. All rights reserved unless otherwise specified by the repository owner.
