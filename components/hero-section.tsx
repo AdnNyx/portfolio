@@ -196,7 +196,7 @@ export default function HeroSection() {
             fill
             priority
             onLoad={(e) =>
-              setRasio(e.target.naturalWidth / e.target.naturalHeight)
+              setRasio(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)
             }
             onError={() => setGagal(true)}
             className="object-contain object-bottom z-10"
@@ -293,7 +293,7 @@ export default function HeroSection() {
         <span
           className="intro-naik inline-block"
           style={{
-            "--dari": "calc(100% + 4rem)",
+            ["--dari" as string]: "calc(100% + 4rem)",
             animationDelay: `${INTRO.judul}s`,
           }}
         >

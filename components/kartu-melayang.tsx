@@ -119,7 +119,7 @@ export default function KartuMelayang({ otomatis = 0 }) {
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
 
-    const u = {};
+    const u: Record<string, WebGLUniformLocation | null> = {};
     [
       "layar",
       "pos",

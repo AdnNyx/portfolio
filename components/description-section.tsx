@@ -35,7 +35,7 @@ function splitText(text) {
 
     return (
       <span key={index} className="inline-block whitespace-nowrap">
-        {Array.from(word).map((char, charIndex) => (
+        {Array.from<string>(word).map((char, charIndex) => (
           <span key={charIndex} className="reveal-char inline-block">
             {char}
           </span>

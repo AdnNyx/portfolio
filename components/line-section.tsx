@@ -106,7 +106,7 @@ export default function GarisSection() {
       );
       isiRef.current.style.transform = `translate3d(0, ${-naik}px, 0)`;
 
-      const kolom = Array.from(tiraiRef.current.children).filter(
+      const kolom = (Array.from(tiraiRef.current.children) as HTMLElement[]).filter(
         (el) => el.offsetWidth > 0, // di HP cuma 6 kolom
       );
       const pusat = (kolom.length - 1) / 2;

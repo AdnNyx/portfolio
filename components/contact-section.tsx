@@ -67,7 +67,7 @@ const KOSONG = {
 };
 
 // [name, label, type, placeholder, wajib]
-const ISIAN = [
+const ISIAN: [string, string, string, string, boolean][] = [
   ["name", "Name", "text", "John Doe", true],
   ["email", "Email", "email", "john@example.com", true],
   ["country", "Country", "text", "Indonesia", true],

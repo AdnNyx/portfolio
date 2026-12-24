@@ -4,7 +4,7 @@ import { twMerge } from "tailwind-merge";
 import { handleSmoothScroll } from "../utils/scroll-to";
 
 // ada href = link, ga ada href = tombol biasa (bisa buat submit)
-export default function Button3({ href, text, className = "", ...props }) {
+export default function Button3({ href, text, className = "", ...props }: { href?: string; text: string; className?: string; [key: string]: any }) {
   const gaya = twMerge(
     "group relative flex justify-center items-center gap-4 h-fit px-4 py-2 text-second3 transition-colors duration-300 w-fit font-normal cursor-pointer disabled:cursor-wait disabled:opacity-50",
     className,
@@ -20,7 +20,7 @@ export default function Button3({ href, text, className = "", ...props }) {
 
       {/* Rolling Text */}
       <span className="flex overflow-hidden h-5">
-        {Array.from(text).map((char, i) => (
+        {Array.from<string>(text).map((char, i) => (
           <span
             key={`${char}-${i}`}
             className="relative block h-5 overflow-hidden"

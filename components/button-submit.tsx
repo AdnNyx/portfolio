@@ -4,6 +4,12 @@ export default function ButtonSubmit({
   type = "submit",
   onClick,
   className = "",
+}: {
+  text: string;
+  isSubmitting?: boolean;
+  type?: "button" | "submit" | "reset";
+  onClick?: () => void;
+  className?: string;
 }) {
   return (
     <button
@@ -14,7 +20,7 @@ export default function ButtonSubmit({
     >
       {/* Rolling text per character */}
       <span className="flex overflow-hidden h-5">
-        {Array.from(text).map((char, i) => (
+        {Array.from<string>(text).map((char, i) => (
           <span
             key={`${char}-${i}`}
             className="relative block h-5 overflow-hidden"

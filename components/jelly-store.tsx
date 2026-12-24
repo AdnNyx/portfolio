@@ -11,7 +11,7 @@ const DAMPING = 11; // kecil = makin mantul/jelly, besar = makin kaku
 const REST_THRESHOLD = 0.05;
 /* ========================================================= */
 
-const subs = new Set();
+const subs = new Set<(d: number) => void>();
 const s = { d: 0, v: 0, sv: 0, lastY: 0, last: 0, raf: 0 };
 // d > 0 = scroll ke bawah, d < 0 = scroll ke atas
 
