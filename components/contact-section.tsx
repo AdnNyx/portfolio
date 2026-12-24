@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link.js";
+import Link from "next/link";
 import { information } from "../data/information";
 import Button3 from "./button-3";
 import KartuMelayang from "./kartu-melayang";
@@ -135,6 +135,11 @@ export default function ContactSection() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+    if (!accessKey) {
+      alert("Contact form is not configured yet. Please contact directly via Email or WhatsApp.");
+      return;
+    }
     setIsSubmitting(true);
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -144,7 +149,7 @@ export default function ContactSection() {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY,
+          access_key: accessKey,
           subject: `New Project Inquiry from ${formData.name} (${formData.projectType})`,
           from_name: formData.name,
           ...formData,

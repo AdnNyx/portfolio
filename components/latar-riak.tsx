@@ -55,10 +55,10 @@ export default function LatarRiak({ siap, mulai = 0.2, jeda = 0.1, KOTAK }) {
     const diam = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const prog = gl.createProgram();
-    [
+    ([
       [gl.VERTEX_SHADER, VERTEX],
       [gl.FRAGMENT_SHADER, FRAGMENT],
-    ].forEach(([tipe, kode]) => {
+    ] as [number, string][]).forEach(([tipe, kode]) => {
       const s = gl.createShader(tipe);
       gl.shaderSource(s, kode);
       gl.compileShader(s);

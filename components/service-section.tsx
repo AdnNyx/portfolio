@@ -104,10 +104,10 @@ export default function ServicesSection() {
     if (!gl) return;
 
     const prog = gl.createProgram();
-    [
+    ([
       [gl.VERTEX_SHADER, VERTEX],
       [gl.FRAGMENT_SHADER, FRAGMENT],
-    ].forEach(([tipe, kode]) => {
+    ] as [number, string][]).forEach(([tipe, kode]) => {
       const s = gl.createShader(tipe);
       gl.shaderSource(s, kode);
       gl.compileShader(s);
@@ -127,7 +127,7 @@ export default function ServicesSection() {
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
 
-    const u = {};
+    const u: Record<string, WebGLUniformLocation | null> = {};
     [
       "layar",
       "R",
@@ -261,7 +261,7 @@ export default function ServicesSection() {
       );
       isiRef.current.style.transform = `translate3d(0, ${-naik}px, 0)`;
       const tirai = naik / batas;
-      const kolom = Array.from(tiraiRef.current.children).filter(
+      const kolom = (Array.from(tiraiRef.current.children) as HTMLElement[]).filter(
         (el) => el.offsetWidth > 0, // di HP cuma 6 kolom
       );
       const tengah = kolom.length / 2; // 3 di HP, 6 di desktop

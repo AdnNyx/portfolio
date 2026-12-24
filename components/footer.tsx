@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link.js";
+import Link from "next/link";
 import Button3 from "./button-3";
 import { information } from "../data/information";
 import { handleSmoothScroll } from "../utils/scroll-to";
@@ -151,7 +151,6 @@ export default function Footer() {
                 key={i}
                 href={item.href}
                 onClick={(e) => {
-                  console.log("LINK DIKLIK:", item.href);
                   handleSmoothScroll(e, item.href);
                 }}
                 className="group flex items-center gap-2 text-second3 hover:text-second3 transition-all duration-300"

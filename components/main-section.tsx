@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image.js";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import Button1 from "./button-1";
 import Button2 from "./button-2";

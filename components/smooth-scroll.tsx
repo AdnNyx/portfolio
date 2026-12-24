@@ -18,7 +18,7 @@ export default function SmoothScroll({ children }) {
       touchMultiplier: 2,
     });
 
-    window.lenis = lenis;
+    (window as unknown as { lenis?: Lenis }).lenis = lenis;
 
     lenis.on("scroll", ScrollTrigger.update);
 
@@ -33,7 +33,7 @@ export default function SmoothScroll({ children }) {
       gsap.ticker.remove(updateLenis);
       lenis.off("scroll", ScrollTrigger.update);
       lenis.destroy();
-      delete window.lenis;
+      delete (window as unknown as { lenis?: Lenis }).lenis;
     };
   }, []);
 

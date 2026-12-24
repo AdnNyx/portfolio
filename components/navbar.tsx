@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image.js";
-import Link from "next/link.js";
+import Image from "next/image";
+import Link from "next/link";
 import Button3 from "./button-3";
 import { handleSmoothScroll } from "../utils/scroll-to";
 import { createPortal } from "react-dom";
@@ -99,6 +99,7 @@ export default function Navbar() {
 
       {/* Mobile menu: appears instantly, without morph animation */}
       {menuOpen &&
+        typeof document !== "undefined" &&
         createPortal(
           <nav
             id="mobile-navigation"

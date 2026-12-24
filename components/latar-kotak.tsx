@@ -51,10 +51,10 @@ export default function LatarKotak() {
     if (!gl) return;
 
     const prog = gl.createProgram();
-    [
+    ([
       [gl.VERTEX_SHADER, VERTEX],
       [gl.FRAGMENT_SHADER, FRAGMENT],
-    ].forEach(([tipe, kode]) => {
+    ] as [number, string][]).forEach(([tipe, kode]) => {
       const s = gl.createShader(tipe);
       gl.shaderSource(s, kode);
       gl.compileShader(s);

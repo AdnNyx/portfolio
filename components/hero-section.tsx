@@ -3,7 +3,7 @@
 import { information } from "../data/information";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image.js";
+import Image from "next/image";
 import FotoUlat from "./foto-ulat";
 import MotionBlur from "./motion-blur";
 

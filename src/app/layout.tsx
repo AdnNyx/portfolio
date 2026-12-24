@@ -4,7 +4,6 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "../../components/navbar";
 import SmoothScroll from "../../components/smooth-scroll";
-import Footer from "../../components/footer";
 import MotionBlur from "../../components/motion-blur";
 import DesktopOnly from "./../../components/desktop-only";
 import KursorAir from "../../components/kursor-air";

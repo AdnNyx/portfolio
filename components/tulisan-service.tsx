@@ -8,7 +8,7 @@ const FONT_SERVICE = "var(--font-aston), 'Aston Script', Aston, cursive";
 const UKURAN = 170; // jalur di bawah dibuat buat ukuran ini
 
 // jalur kuas [path, tebal], urut sesuai urutan nulis (viewBox 1000x360)
-const JALUR = [
+const JALUR: [string, number][] = [
   ["M 2 233 V 108", 20],
   ["M 1 110 L 54 228", 24],
   ["M 54 228 L 106 110", 24],

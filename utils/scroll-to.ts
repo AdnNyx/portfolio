@@ -1,11 +1,14 @@
+const getLenis = () => (window as unknown as { lenis?: { scrollTo: (target: number, opts?: { duration?: number }) => void } }).lenis;
+
 export const handleSmoothScroll = (e, href) => {
   if (!href) return;
 
   if (href === "/") {
     e.preventDefault();
 
-    if (window.lenis) {
-      window.lenis.scrollTo(0, { duration: 1.2 });
+    const topLenis = getLenis();
+    if (topLenis) {
+      topLenis.scrollTo(0, { duration: 1.2 });
     } else {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -24,7 +27,7 @@ export const handleSmoothScroll = (e, href) => {
     return;
   }
 
-  const lenis = window.lenis;
+  const lenis = getLenis();
 
   if (!lenis) {
     target.scrollIntoView({
