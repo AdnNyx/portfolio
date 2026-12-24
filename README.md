@@ -2,13 +2,13 @@
 
 # NanDev Portfolio — Editorial-Modern Web & AI Showcase
 
-[https://img.shields.io/badge/Next.js-16.3.7-000000?style=flat-square&logo=nextdotjs&logoColor=white]
-[https://img.shields.io/badge/React-19.2.8-20232A?style=flat-square&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
-[https://img.shields.io/badge/GSAP-3.15-88CE02?style=flat-square&logo=greensock&logoColor=black]
-[https://img.shields.io/badge/Lenis-1.3-111111?style=flat-square]
-[https://img.shields.io/badge/Graphics-WebGL_%2F_OGL-7C3AED?style=flat-square&logo=webgl&logoColor=white]
+![Next.js][https://img.shields.io/badge/Next.js-16.3.7-000000?style=flat-square&logo=nextdotjs&logoColor=white]
+![React][https://img.shields.io/badge/React-19.2.8-20232A?style=flat-square&logo=react&logoColor=61DAFB]
+![TypeScript][https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white]
+![Tailwind][https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
+![GSAP][https://img.shields.io/badge/GSAP-3.15-88CE02?style=flat-square&logo=greensock&logoColor=black]
+![Lenis][https://img.shields.io/badge/Lenis-1.3-111111?style=flat-square]
+![WebGL][https://img.shields.io/badge/Graphics-WebGL_%2F_OGL-7C3AED?style=flat-square&logo=webgl&logoColor=white]
 
 **NanDev Portfolio** is an interactive, editorial-modern portfolio and service showcase built for **NanDev (Mahfudin Adnan)** — **Web Developer & AI/ML Engineer**. Engineered with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it combines scroll-driven storytelling, custom **WebGL** shaders, and production-ready deployment hygiene.
 
