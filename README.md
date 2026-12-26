@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Graphics-WebGL_%2F_OGL-7C3AED?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
 </p>
 
-**NanDev Portfolio** is an interactive, editorial-modern portfolio and service showcase built for **NanDev (Mahfudin Adnan)** — **Web Developer & AI/ML Engineer**. Engineered with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it combines scroll-driven storytelling, custom **WebGL** shaders, and production-ready deployment hygiene.
+**NanDev Portfolio** is an interactive, editorial-modern portfolio and service showcase built for **NanDev (Mahfudin Adnan)** - **Web Developer & AI/ML Engineer**. Engineered with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, it combines scroll-driven storytelling, custom **WebGL** shaders, and production-ready deployment hygiene.
 
 Demo: [nandev.my.id](https://nandev.my.id)
 
